@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 min-h-screen;
+}
+
+#app {
+  @apply min-h-screen;
+}
+
+.drop-active {
+  @apply border-indigo-400 bg-indigo-950/50;
+}
+
+.viewer-canvas {
+  @apply w-full h-full;
+}
+
+.toolbar-button[disabled] {
+  @apply opacity-40 cursor-not-allowed;
+}
+
+.axes-overlay canvas {
+  pointer-events: none;
+}
